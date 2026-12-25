@@ -1,0 +1,14 @@
+{
+ "_note": "Market Pulse scan list. group = broad / sector / industry / style / country / israel / other / bond / macro. high_vol marks the 8% trend tolerance.",
+ "broad": ["SPY","RSP","ACWI","EFA","EEM","SCZ","QQQ","IWM"],
+ "sector": ["XLK","XLC","XLY","XLF","XLV","XLI","XLE","XLB","XLU","XLP","XLRE"],
+ "industry": ["IGV","CIBR","SKYY","SMH","XBI","PPH","IHI","ITA","ITB","KRE","KBE","IYT","XRT","XOP","OIH","XME","PAVE","ICLN","TAN","URA","COPX","GDX","BOTZ","KIE","PHO","GRID","MOO","JETS","IHF","LIT","REMX"],
+ "style": ["VTV","QUAL","SCHD","USMV","MTUM"],
+ "country": ["VGK","EWU","EWG","EWJ","EWY","EWT","INDA","MCHI","EWZ","EWC","EWA","EWW","EIS","EWL","EWQ","EWP","EWI","EPOL","VNM","EZA","KSA"],
+ "israel": ["TA35.TA","^TA125.TA","TA90.TA","KSM-F55.TA","HRL-F12.TA","TCH-F118.TA","TCH-F83.TA","KSM-F206.TA","TCH-F136.TA","MTF-F74.TA","MTF-F18.TA","KSM-F34.TA"],
+ "other": ["GLD","SLV"],
+ "bond": ["SHY","IEI","IEF","TLT","TIP","VTIP","USFR","AGG","MBB","LQD","VCIT","HYG","EMB","BNDX","TCH-F88.TA","TCH-F31.TA","TCH-F32.TA","TCH-F87.TA","TCH-F25.TA","TCH-F33.TA","TCH-F91.TA","TCH-F10.TA","KSM-F40.TA","TCH-F27.TA","TCH-F34.TA","TCH-F41.TA","TCH-F64.TA"],
+ "macro": ["^GSPC","^NDX","^VIX","^VIX3M","^TNX","ILS=X","CL=F","GC=F"],
+ "broad_tolerance": ["SPY","RSP","ACWI","EFA","EEM","SCZ","TA35.TA","^TA125.TA","TA90.TA"],
+ "high_vol": ["QQQ","IWM","IGV","CIBR","SKYY","SMH","XBI","ITA","ITB","XOP","OIH","XME","ICLN","TAN","URA","COPX","GDX","BOTZ","GRID","LIT","REMX","JETS","MOO","PHO","VNM","MTF-F74.TA","MTF-F18.TA","KSM-F206.TA"]
+}
