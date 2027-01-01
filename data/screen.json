@@ -1,7 +1,7 @@
 {
  "version": "4.0",
- "as_of_utc": "2027-01-01T20:24:13+00:00",
- "as_of_new_york": "2027-01-01T15:24-05:00",
+ "as_of_utc": "2027-01-01T20:59:58+00:00",
+ "as_of_new_york": "2027-01-01T15:59-05:00",
  "source": "Yahoo Finance via yfinance, completed daily closes",
  "missing": [
   "TCH-F33.TA"
